@@ -55,10 +55,13 @@ class FeatureSwitchController @Inject()(featureSwitch: FeatureSwitchView)
 
     val featureSwitches = submittedData flatMap FeatureSwitch.get
 
-    switches.foreach(fs =>
-      if (featureSwitches.contains(fs)) enable(fs)
-      else disable(fs)
-    )
+    switches.foreach { fs =>
+      if (featureSwitches.contains(fs)) {
+        enable(fs)
+      } else {
+        disable(fs)
+      }
+    }
 
     Redirect(uk.gov.hmrc.incometaxsubscriptioneligibilityfrontend.testonly.controllers.routes.FeatureSwitchController.show)
   }
