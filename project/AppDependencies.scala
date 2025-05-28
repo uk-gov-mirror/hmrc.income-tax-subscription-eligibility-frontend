@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import sbt._
+import sbt.*
 
 object AppDependencies {
 
-  private val bootstrapVersion = "8.4.0"
-  private val playHmrcFrontendVersion = "10.11.0"
-  private val jsoupVersion = "1.16.1"
+  private val bootstrapVersion = "9.12.0"
+  private val playHmrcFrontendVersion = "12.1.0"
+  private val jsoupVersion = "1.20.1"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc" %% "bootstrap-frontend-play-30" % bootstrapVersion,
