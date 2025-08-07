@@ -35,7 +35,7 @@ class SigningUpController @Inject()(appConfig: AppConfig,
   }
 
   val submit: Action[AnyContent] = Action { _ =>
-    Redirect(routes.CheckAccountingPeriodController.show)
+    Redirect(appConfig.incomeTaxSubscriptionFrontendFirstPageFullUrl)
   }
 
   val backLink: String = appConfig.govukGuidanceITSASignUpIndivLink
