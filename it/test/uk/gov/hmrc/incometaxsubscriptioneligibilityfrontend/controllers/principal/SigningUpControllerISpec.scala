@@ -142,7 +142,7 @@ class SigningUpControllerISpec extends ComponentSpecBase with ViewSpec {
     "redirect to the start of the agent sign up" in {
       submitResult must have(
         httpStatus(SEE_OTHER),
-        redirectUri(routes.CheckAccountingPeriodController.show.url)
+        redirectUri(appConfig.incomeTaxSubscriptionFrontendFirstPageFullUrl)
       )
     }
   }
