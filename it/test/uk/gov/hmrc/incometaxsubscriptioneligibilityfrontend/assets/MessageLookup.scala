@@ -105,6 +105,7 @@ object MessageLookup {
       val paraOne = "Make sure your client uses either:"
       val bulletOne = "an accounting period that runs from 6 April to 5 April"
       val bulletTwo = "an accounting period that runs from 1 April to 31 March (and their compatible software supports calendar update periods)"
+      val paraTwo = "From the 2026 to 2027 tax year, this service will be extended to people with any accounting period. You must submit your client’s Self Assessment tax return for the tax years up to 5 April 2025 as normal."
     }
 
     object CheckSignUp {

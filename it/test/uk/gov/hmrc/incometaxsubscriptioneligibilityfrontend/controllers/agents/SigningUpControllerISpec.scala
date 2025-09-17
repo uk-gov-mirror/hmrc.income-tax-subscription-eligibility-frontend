@@ -92,6 +92,10 @@ class SigningUpControllerISpec extends ComponentSpecBase with ViewSpec {
           "has a bullet point two" in {
             bulletList.selectNth("li", 2).text mustBe AccountingPeriod.bulletTwo
           }
+
+          "has a second paragraph" in {
+            mainContent.selectNth("p",5).text mustBe AccountingPeriod.paraTwo
+          }
         }
 
         "has a check sign up section" which {
@@ -100,7 +104,7 @@ class SigningUpControllerISpec extends ComponentSpecBase with ViewSpec {
           }
 
           "has a first paragraph" in {
-            mainContent.selectNth("p", 5).text mustBe CheckSignUp.paraOne
+            mainContent.selectNth("p", 6).text mustBe CheckSignUp.paraOne
           }
 
           def bulletList: Element = mainContent.selectNth("ul", 2)
@@ -118,7 +122,7 @@ class SigningUpControllerISpec extends ComponentSpecBase with ViewSpec {
           }
 
           "has a second paragraph" in {
-            mainContent.selectNth("p", 6).text mustBe CheckSignUp.paraTwo
+            mainContent.selectNth("p", 7).text mustBe CheckSignUp.paraTwo
           }
         }
 
