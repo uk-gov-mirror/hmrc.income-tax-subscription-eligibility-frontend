@@ -74,6 +74,7 @@ agent.signing-up.accounting-period.heading                              = Accoun
 agent.signing-up.accounting-period.para-1                               = Make sure your client uses either:
 agent.signing-up.accounting-period.bullet-1                             = an accounting period that runs from 6 April to 5 April
 agent.signing-up.accounting-period.bullet-2                             = an accounting period that runs from 1 April to 31 March (and their compatible software supports calendar update periods)
+agent.signing-up.accounting-period.para-2                               = From the 2026 to 2027 tax year, this service will be extended to people with any accounting period. You must submit your client’s Self Assessment tax return for the tax years up to 5 April 2025 as normal.
 agent.signing-up.check-sign-up.heading                                  = We will check if you can sign up each client
 agent.signing-up.check-sign-up.para-1                                   = When you continue, you’ll need to enter these details for one of your clients:
 agent.signing-up.check-sign-up.bullet-1                                 = name

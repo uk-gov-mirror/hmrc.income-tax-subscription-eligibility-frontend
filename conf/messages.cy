@@ -74,6 +74,7 @@ agent.signing-up.accounting-period.heading                              = Cyfnod
 agent.signing-up.accounting-period.para-1                               = Gwnewch yn siŵr bod eich cleient yn defnyddio y naill neu’r llall o’r canlynol:
 agent.signing-up.accounting-period.bullet-1                             = cyfnod cyfrifyddu sy’n rhedeg o 6 Ebrill i 5 Ebrill
 agent.signing-up.accounting-period.bullet-2                             = cyfnod cyfrifyddu sy’n rhedeg o 1 Ebrill i 31 Mawrth (a bod modd defnyddio cyfnodau diweddaru calendr gyda’i feddalwedd sy’n cydweddu)
+agent.signing-up.accounting-period.para-2                               = O flwyddyn dreth 2026 i 2027, bydd y gwasanaeth hwn yn cael ei ymestyn i bobl ag unrhyw gyfnod cyfrifyddu. Mae’n rhaid i chi gyflwyno Ffurflenni Treth Hunanasesiad eich cleient ar gyfer y blynyddoedd treth hyd at 5 Ebrill 2025 yn ôl yr arfer.
 agent.signing-up.check-sign-up.heading                                  = Byddwn yn gwirio a all eich cleient gofrestru pan fyddwch yn mynd ati i’w gofrestru
 agent.signing-up.check-sign-up.para-1                                   = Pan fyddwch yn mynd yn eich blaen, bydd angen i chi nodi’r manylion canlynol ar gyfer un o’ch cleientiaid:
 agent.signing-up.check-sign-up.bullet-1                                 = enw
